@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Clóvis Torquato",
+  "description": "Landing page premium mobile-first do Dr. Clóvis Torquato para projetos de sorriso em Colombo/PR, focada em agendamento de consulta de avaliação cortesia via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
